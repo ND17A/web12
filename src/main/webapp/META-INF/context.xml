@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Context path="/BaiTap8/">
+
+    <Resource name="jdbc/ducanh" auth="Container" 
+        driverClassName="org.postgresql.Driver" 
+        url="jdbc:postgresql://dpg-d4n94tali9vc73fe8dig-a.singapore-postgres.render.com:5432/murach_user?sslmode=require"
+        username="murach_user" password="dgwUg8ZHoUCs57lbmogxh9D9Ki5E6ISz" 
+        maxActive="100" maxIdle="30" maxWait="10000" 
+        logAbandoned="true" removeAbandoned="true" 
+        removeAbandonedTimeout="60" type="javax.sql.DataSource" />
+
+</Context>
+
